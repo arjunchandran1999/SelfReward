@@ -1,0 +1,5 @@
+[default]
+entity = arjchan
+project = Self_Reward_Final_Project
+base_url = https://api.wandb.ai
+
